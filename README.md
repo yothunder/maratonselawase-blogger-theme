@@ -101,4 +101,4 @@ Uses standard classic template conditionals and tags:
 
 ## License
 
-Personal blog theme for **Maraton Selawase**. Fork and adapt freely; attribution appreciated.
+[MIT](LICENSE) — Copyright (c) 2026 Maraton Selawase. Use, modify, and distribute freely; keep the copyright notice. Attribution appreciated.
